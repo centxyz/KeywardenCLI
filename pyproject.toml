@@ -3,7 +3,7 @@ name = "keywarden-cli"
 version = "1.0.0"
 description = "A local encrypted credential vault with atomic storage and safe secret display"
 requires-python = ">=3.9"
-dependencies = ["cryptography>=42,<51"]
+dependencies = ["cryptography>=42,<52"]
 license = "MIT"
 authors = [{ name = "cent" }]
 
